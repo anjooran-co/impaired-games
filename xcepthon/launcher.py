@@ -4,6 +4,7 @@ import subprocess
 import sys
 import os
 
+
 # Configure the modern visual theme
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("blue")
